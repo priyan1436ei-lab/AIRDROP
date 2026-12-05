@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer AirDrop-style concentric arc -->
+    <path
+        android:pathData="M27,54 A27,27 0 1,1 81,54 A27,27 0 1,1 27,54"
+        android:strokeWidth="3.5"
+        android:strokeColor="#007AFF"
+        android:strokeAlpha="0.35"
+        android:fillColor="@android:color/transparent" />
+
+    <!-- Middle concentric arc -->
+    <path
+        android:pathData="M36,54 A18,18 0 1,1 72,54 A18,18 0 1,1 36,54"
+        android:strokeWidth="4"
+        android:strokeColor="#007AFF"
+        android:strokeAlpha="0.65"
+        android:fillColor="@android:color/transparent" />
+
+    <!-- Inner concentric arc -->
+    <path
+        android:pathData="M45,54 A9,9 0 1,1 63,54 A9,9 0 1,1 45,54"
+        android:strokeWidth="4.5"
+        android:strokeColor="#007AFF"
+        android:fillColor="@android:color/transparent" />
+
+    <!-- Center dot -->
+    <path
+        android:pathData="M54,50 A4,4 0 1,1 53.99,50 Z"
+        android:fillColor="#FFFFFF" />
+</vector>
